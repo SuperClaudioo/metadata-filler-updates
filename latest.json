@@ -1,8 +1,30 @@
 {
   "apps": {
-    "free": {"version": "1.4.0", "download": "", "notes": []},
-    "ai": {"version": "1.4.0", "download": "", "notes": []}
+    "free": {
+      "version": "1.5.6",
+      "download": "https://superclaudioo.gumroad.com/l/metadata-filler",
+      "notes": [
+        "Upload to YouTube and the Sales Tracker are now in the free app.",
+        "Sales Tracker: import a whole folder of sales reports, or let the app watch a folder for new ones.",
+        "New Soft Dark and Soft Light themes.",
+        "Run on a NAS: makes a folder with everything your NAS needs to run the app.",
+        "Safer uploads and Phone Access, which now has its own PIN.",
+        "Also available for Linux."
+      ]
+    },
+    "ai": {
+      "version": "1.5.6",
+      "download": "https://gumroad.com/library",
+      "notes": [
+        "Better video saving: real 10-bit H.265, and new DNxHR formats.",
+        "Upload to YouTube: tall thumbnails for vertical videos.",
+        "Sales Tracker: import a whole folder of sales reports, or let the app watch a folder for new ones.",
+        "New Soft Dark and Soft Light themes.",
+        "Run on a NAS: makes a folder with everything your NAS needs to run the app.",
+        "Safer uploads and Phone Access, which now has its own PIN."
+      ]
+    }
   },
-  "ai_page": "",
+  "ai_page": "https://superclaudioo.gumroad.com/l/metadata-filler-ai",
   "contact": "claudiotools.apps+metadatafiller@gmail.com"
 }
